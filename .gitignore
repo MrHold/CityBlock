@@ -1,0 +1,23 @@
+# В репозиторий попадает только программа
+/*
+!/.gitignore
+!/README.md
+!/build_gcc.bat
+!/CityBlock.vcxproj
+!/src/
+!/shaders/
+!/assets/
+!/third_party/
+!/tools/
+
+/tools/*
+!/tools/gen_textures.py
+
+/third_party/*.zip
+/third_party/glfw-3.4.bin.WIN64/*
+!/third_party/glfw-3.4.bin.WIN64/LICENSE.md
+!/third_party/glfw-3.4.bin.WIN64/include/
+!/third_party/glfw-3.4.bin.WIN64/lib-mingw-w64/
+!/third_party/glfw-3.4.bin.WIN64/lib-vc2022/
+
+__pycache__/
